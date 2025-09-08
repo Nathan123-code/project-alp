@@ -1,0 +1,103 @@
+
+
+Nama bahan makan, Kategori, Kalori (kcal}, Protein (g), Karbohidrat (g), Lemak (g), Serat (g)
+Nasi Putih , Karbohidrat , 130 , 2.4 , 28.6 , 0.3 , 0.5
+Nasi Merah , Karbohidrat Diet , 112 , 2.6 , 23.5 , 0.9 , 1.8
+Roti Tawar , Karbohidrat , 265 , 8.0 , 49.0 , 3.2 , 2.0  
+Roti Gandum , Karbohidrat Diet , 250 , 13.0 , 43.0 , 3.0 , 6.0
+Oatmeal , Karbohidrat Diet , 389 , 16.9 , 66.3 , 6.9 , 10.6
+Jagung , Karbohidrat , 96 , 3.4 , 21.6 , 1.5 , 2.7  
+Singkong , Karbohidrat Diet , 160 , 1.4 , 38.1 , 0.3 , 1.8
+Ubi Ungu , Karbohidrat Diet , 86 , 1.3 , 20.7 , 0.1 , 3.0
+Talas , Karbohidrat Diet , 112 , 1.5 , 26.5 , 0.2 , 4.1
+Ubi Jalar , Karbohidrat Diet , 86 , 1.6 , 20.1 , 0.1 , 3.0
+Kentang , Karbohidrat Diet , 77 , 2.0 , 17.6 , 0.1 , 2.2
+Mie Instan , Karbohidrat Murah , 460 , 9.8 , 63.6 , 16.6 , 2.0
+
+
+Bayam , Sayur , 23 , 2.9 , 3.6 , 0.3 , 2.0
+Kangkung , Sayur , 35 , 2.6 , 6.7 , 0.3 , 2.0
+Wortel , Sayur , 35 , 0.8 , 8.2 , 0.2 , 2.8 
+Tomat , Sayur , 18 , 0.9 , 3.9 , 0.2 , 1.2 
+Kol , Sayur , 25 , 1.3 , 5.8 , 0.1 , 2.5 
+Buncis , Sayur , 31 , 1.8 , 7.1 , 0.1 , 2.7
+Kacang Panjang , Sayur , 47 , 2.8 , 8.4 , 0.4 , 2.9
+Sawi Hijau , Sayur , 22 , 2.2 , 3.9 , 0.2 , 1.8 
+Labu Kuning , Sayur , 26 , 1.0 , 6.5 , 0.1 , 2.0
+Selada , Sayur , 15 , 1.0 , 2.9 , 0.2 , 1.0
+Daun Singkong , Sayur , 27 , 2.5 , 4.3 , 0.2 , 4.4
+Asparagus , Sayur , 20 , 2.2 , 3.7 , 0.2 , 2.1
+Labu Siam , Sayur , 16 , 0.9 , 3.7 , 0.1 , 1.0
+Terong , Sayur Sampingan , 25 , 1.0 , 5.9 , 0.2 , 3.0
+Petai , Sayur Sampingan , 92 , 7.0 , 24.0 , 0.4 , 3.0
+Jengkol , Sayur Sampingan , 140 , 8.0 , 26.0 , 1.4 , 3.0
+ 
+
+Apel , Buah , 52 , 0.3 , 13.8 , 0.2 , 2.4
+Pisang , Buah , 89 , 1.1 , 22.8 , 0.3 , 2.6 
+Mangga , Buah , 60 , 0.8 , 14.9 , 0.4 , 1.6
+Jeruk , Buah , 47 , 0.9 , 11.8 , 0.1 , 2.4
+Pepaya , Buah , 43 , 0.5 , 10.8 , 0.1 , 1.7
+Alpukat , Buah , 160 , 2.0 , 8.5 , 14.7 , 6.7
+Anggur , Buah , 69 , 0.7 , 18.1 , 0.2 , 0.9
+Durian , Buah , 147 , 1.5 , 36.0 , 5.3 , 3.8
+Nangka , Buah , 95 , 1.5 , 24.0 , 0.4 , 2.4
+Nangka , Buah , 95 , 1.5 , 24.0 , 0.4 , 2.4
+Salak , Buah , 82 , 2.0 , 22.3 , 0.4 , 2.6
+Sirsak , Buah , 66, 1.0 , 16.3 , 0.3 , 3.3
+Manggis , Buah , 73 , 0.8 , 18.3 , 0.6 , 1.6
+
+
+Tahu , Protein Murah , 76 , 8.0 , 1.9 , 4.8 , 0.0
+Tempe , Protein Murah , 192 , 20.0 , 9.4 , 10.8 , 0.0
+Jamur Tiram , Protein Murah , 33 , 3.3 , 7.1 , 0.3 , 2.3
+Jamur Kuping , Protein Murah , 38 , 3.5 , 6.0 , 0.2 , 1.9
+Jamur Kancing , Protein Murah , 22 , 3.0 , 3.3 , 0.3 , 1.2
+Jamur Shiitake , Protein Mahal , 34 , 3.5 , 6.7 , 0.3 , 2.0
+Jamur Enoki , Protein Mahal , 37 , 2.7 , 7.0 , 0.3 , 1.7
+Dada Ayam (Tanpa Kulit) , Protein Diet , 165 , 31.0 , 0.0 , 3.6 , 0.0
+Dada Ayam (dengan Kulit) , Protein , 197 , 19.0 , 0.0 , 14.0 , 0.0
+Paha Ayam (Dengan Kulit) , Protein , 209 , 23.0 , 0.0 , 11.0 , 0.0
+Sayap Ayam (Dengan Kulit) , Protein , 203 , 27.0 , 0.0 , 8.0 , 0.0
+Ati Ayam , Protein , 169 , 24.0 , 1.1 , 7.6, 0.0
+Ampela Ayam , Protein , 129 , 20.0 , 0.0 , 5.2 , 0.0
+Daging Bebek , Protein , 337 , 19.0 , 0.0 , 28.0 , 0.0
+Telur Ayam (Per Butir) , Protein , 68 , 6.3 , 0.6 , 4.8 , 0
+Telur Bebek (Per Butir) , Protein , 130 , 13.0 , 1 , 9.0, 0
+Telur Bebek  asin (Per Butir) , Protein , 180 , 13.0 , 1 , 14.0 , 0
+Telur Puyuh (Per Butir) , Protein , 14 , 1.2 , 0.04 , 1 , 0
+Has Dalam Sapi , Protein  , 250 , 26 , 0 , 17 , 0
+Sandung Lamur (Chuck) Sapi , Protein , 250 , 22 , 0 , 20 , 0
+Paha Belakang (Round/Rump) Sapi , Protein , 230 , 29 , 0 , 15 , 0
+Iga Sapi (Rib) , Protein , 300 , 20 , 0 , 23 , 0
+Paha Depan (Brisket) Sapi , Protein , 250 , 26 , 0 , 17 , 0
+Leher (Neck) Sapi , Protein , 215 , 22 , 0 , 14 , 0
+Lengan (Shank) Sapi , Protein , 210 , 24 , 0 , 12 , 0
+Paha Belakang (Sirloin Steak) Sapi , Protein , 242 , 27 , 0 , 15 ,0
+Daging Giling Sapi , Protein , 250 , 26 , 0 , 17 , 0
+Otak, Hati, dan Ampela (Offal) Sapi , Protein , 140 , 20 , 0 , 9 , 0
+Buntut Sapi , Protein , 270 , 20.0, 0.0 , 22.0 ,0.0
+Ikan Tuna , Protein Mahal , 132 , 28.0 , 0.0 , 1.0 , 0.0
+Ikan Salmon , Protein Mahal , 208 , 20.0 , 0.0 , 13.0 , 0.0
+Udang , Protein , 99 , 20.9 , 0.0, 0.3 , 0.0
+Gurita , Protein mahal , 82 , 14.0 , 3.0 , 1.5 .0
+Cumi , Protein , 92 , 15.0 , 3.0 , 1.0 , 0.0
+Kerang Tiram ,Protein Mahal , 90 , 18.0 , 3.5 , 1.0 , 0.0
+Kerang Hijau , Protein , 105 , 19.0 , 2.0 , 1.5 , 0.0
+Kerang Manis , Protein , 79 , 15.0 , 3.0 , 1.0 , 0.0
+Kerang Batu , Protein Hewani , 110 , 20.0 , 3.0 , 1.0 , 0.0
+Ikan Lele , Protein Murah , 122 , 15.6 , 0.0 , 6.0 , 0.0
+Ikan Nila ,  , 110 , 19.0 , 0.0 , 4.0 , 0.0
+Ikan Mas, Protein Murah , 130 , 20.0 , 0.0 , 5.0 , 0.0
+Ikan Gabus , Protein , 100 , 18.0 , 0.0 , 2.0 , 0.0
+Ikan Kembung , Protein Murah , 135 , 21.0 , 0.0 , 6.0 , 0.0
+Ikan Tenggiri , Protein , 142 , 23.0 , 0.0 , 4.0 , 0.0
+Ikan Bawal , Protein , 130 , 22.0 , 0.0 , 5.0 , 0.0
+Ikan Cakalang , Protein Murah , 180 , 28.0 , 0.0 , 9.0 , 0.0 
+Ikan Patin , Protein Murah , 105 , 20.0 , 0.0 , 3.0 , 0.0  
+Ikan Baramundi , Protein , 150 , 22.0 , 0.0 , 8.0 , 0.0 
+
+
+
+
+

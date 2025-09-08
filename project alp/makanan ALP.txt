@@ -1,0 +1,88 @@
+Nasi Putih, Karbohidrat, 130, 2.4, 28.6, 0.3, 0.5
+Nasi Merah, Karbohidrat Diet, 115, 2.5, 23, 0.8, 1.6
+Nasi Jagung, Karbohidrat Diet, 160, 4, 34, 2, 4.5
+Roti Tawar (Sari Roti) per slice, Karbohidrat, 120, 3, 22, 2, 1
+Roti Gandum (Sari Roti) per slice, Karbohidrat Diet, 120, 4, 23, 2, 2.5
+Oatmeal, Karbohidrat Diet, 70, 2.5, 12, 1.5, 1.7
+Singkong, Karbohidrat Diet, 130, 1.2, 31, 0.3, 1.4
+Ubi Ungu, Karbohidrat Diet, 76, 1.0, 18.0, 0.1, 2.5
+Talas, Karbohidrat Diet, 112, 1.5, 26.5, 0.2, 4.1
+Ubi Jalar, Karbohidrat Diet, 76, 1.2, 18.0, 0.1, 2.5
+Kentang Rebus, Karbohidrat Diet, 77, 2.0, 17.6, 0.1, 2.2
+Mi Instan, Karbohidrat Murah, 375, 7, 50, 17, 1.5
+Bayam, Sayur Murah, 23, 2.9, 3.6, 0.3, 2
+Kangkung, Sayur, 35, 2.6, 6.7, 0.3, 2
+Wortel, Sayur Diet, 35, 0.8, 8.2, 0.2, 2.8 
+Tomat, Sayur Diet, 18, 0.9, 3.9, 0.2, 1.2 
+Kol, Sayur, 25, 1.3, 5.8, 0.1, 2.5 
+Buncis, Sayur, 31, 1.8, 7.1, 0.1, 2.7
+Kacang Panjang, Sayur, 47, 2.8, 8.4, 0.4, 2.9
+Sawi Hijau, Sayur Murah, 22, 2.2, 3.9, 0.2, 1.8 
+Labu Kuning, Sayur, 26, 1, 6.5, 0.1, 2
+Selada, Sayur, 15, 1, 2.9, 0.2, 1
+Daun Singkong, Sayur Diet, 27, 2.5, 4.3, 0.2, 4.4
+Asparagus, Sayur, 20, 2.2, 3.7, 0.2, 2.1
+Labu Siam, Sayur, 16, 0.9, 3.7, 0.1, 1.0
+Terong, Sayur Sampingan, 25, 1, 5.9, 0.2, 3
+Petai, Sayur Sampingan, 92, 7, 24, 0.4, 3
+Jengkol, Sayur Sampingan, 140, 8.0, 26, 1.4, 3
+Apel, Buah Diet, 52, 0.3, 13.8, 0.2, 2.4
+Pisang, Buah Diet, 89, 1.1, 22.8, 0.3, 2.6 
+Mangga, Buah, 60, 0.8, 14.9, 0.4, 1.6
+Jeruk, Buah, 47, 0.9, 11.8, 0.1, 2.4
+Pepaya, Buah Murah, 43, 0.5, 10.8, 0.1, 1.7
+Alpukat, Buah, 160, 2, 8.5, 14.7, 6.7
+Anggur, Buah, 69, 0.7, 18.1, 0.2, 0.9
+Durian, Buah, 147, 1.5, 36, 5.3, 3.8
+Nangka, Buah, 95, 1.5, 24, 0.4, 2.4
+Salak, Buah, 82, 2, 22.3, 0.4, 2.6
+Sirsak, Buah, 66, 1, 16.3, 0.3, 3.3
+Manggis, Buah Diet, 73, 0.8, 18.3, 0.6, 1.6
+Tahu, Protein Nabati Murah Diet, 76, 8, 1.9, 4.8, 0
+Tempe, Protein Nabati Murah Diet, 192, 20, 9.4, 10.8, 0
+Jamur Tiram, Protein Nabati Murah, 33, 3.3, 7.1, 0.3, 2.3
+Jamur Kuping, Protein Nabati Murah, 38, 3.5, 6.0, 0.2, 1.9
+Jamur Kancing, Protein Nabati Murah, 22, 3, 3.3, 0.3, 1.2
+Jamur Shiitake, Protein Nabati Mahal, 34, 3.5, 6.7, 0.3, 2.0
+Jamur Enoki, Protein Nabati Mahal, 37, 2.7, 7, 0.3, 1.7
+Dada Ayam (Tanpa Kulit), Protein Diet Hewani, 165, 31.0, 0, 3.6, 0
+Dada Ayam (dengan Kulit), Protein Hewani, 197, 19, 0, 14, 0
+Paha Ayam (Dengan Kulit), Protein Hewani, 209, 23, 0, 11, 0
+Sayap Ayam (Dengan Kulit), Protein Hewani, 203, 27, 0, 8, 0
+Ati Ayam, Protein Hewani Murah, 169, 24, 1.1, 7.6, 0
+Ampela Ayam, Protein Hewani Murah, 129, 20, 0, 5.2, 0
+Daging Bebek, Protein Hewani, 337, 19, 0, 28, 0.0
+Telur Ayam (Per Butir), Protein Diet Hewani, 68, 6.3, 0.6, 4.8, 0
+Telur Bebek (Per Butir), Protein Hewani, 130, 13, 1, 9, 0
+Telur Bebek  asin (Per Butir), Protein Hewani, 180, 13, 1, 14, 0
+Telur Puyuh (Per Butir), Protein Hewani, 14, 1.2, 0.04, 1, 0
+Has Dalam Sapi, Protein Hewani, 250, 26, 0, 17, 0
+Sandung Lamur (Chuck) Sapi, Protein Hewani, 250, 22, 0, 20, 0
+Paha Belakang (Round/Rump) Sapi, Protein Hewani, 230, 29, 0, 15, 0
+Iga Sapi (Rib), Protein Hewani, 300, 20, 0, 23, 0
+Paha Depan (Brisket) Sapi, Protein Hewani, 250, 26, 0, 17, 0
+Leher (Neck) Sapi, Protein Hewani, 215, 22, 0, 14, 0
+Lengan (Shank) Sapi, Protein Hewani, 210, 24, 0, 12, 0
+Paha Belakang (Sirloin Steak) Sapi, Protein Hewani, 242, 27, 0, 15,0
+Daging Giling Sapi, Protein Hewani, 250, 26, 0, 17, 0
+Otak; Hati; dan Ampela (Offal) Sapi, Protein Hewani, 140, 20, 0, 9, 0
+Buntut Sapi, Protein Hewani, 270, 20, 0, 22,0
+Ikan Tuna, Protein Mahal Hewani, 132, 28, 0, 1, 0
+Ikan Salmon, Protein Mahal Hewani, 208, 20, 0, 13.0, 0
+Udang, Protein Hewani, 99, 20.9, 0, 0.3, 0
+Gurita, Protein Mahal Hewani, 82, 14, 3, 1.5, 0
+Cumi-Cumi , Protein Hewani, 92, 15, 3, 1, 0
+Kerang Tiram ,Protein Mahal Hewani, 90, 18, 3.5, 1, 0
+Kerang Hijau, Protein Hewani Murah, 105, 19, 2, 1.5, 0
+Kerang Manis, Protein Hewani, 79, 15, 3, 1, 0
+Kerang Batu, Protein Hewani, 110, 20, 3, 1, 0
+Ikan Lele, Protein Murah Hewani, 122, 15.6, 0, 6, 0
+Ikan Nila, Protein Murah Hewani, 110, 19, 0, 4, 0
+Ikan Mas, Protein Murah Hewani, 130, 20, 0, 5, 0
+Ikan Gabus, Protein Hewani, 100, 18, 0, 2, 0
+Ikan Kembung, Protein Murah Hewani, 135, 21, 0, 6, 0
+Ikan Tenggiri, Protein Hewani, 142, 23.0, 0.0, 4.0, 0
+Ikan Bawal, Protein Hewani, 130, 22, 0, 5, 0
+Ikan Cakalang, Protein Murah Hewani, 180, 28, 0, 9, 0 
+Ikan Patin, Protein Murah Hewani, 105, 20, 0, 3, 0 
+Ikan Baramundi, Protein Hewani, 150, 22, 0, 8, 0
